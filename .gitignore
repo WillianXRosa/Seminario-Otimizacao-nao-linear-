@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+venv_pcvrp/
+.env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Gráficos gerados
+grafico/
+
+# VSCode
+.vscode/
